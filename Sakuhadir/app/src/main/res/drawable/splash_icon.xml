@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <inset android:inset="14%">
+            <shape android:shape="oval">
+                <solid android:color="@color/ic_launcher_background" />
+            </shape>
+        </inset>
+    </item>
+    <item>
+        <inset
+            android:drawable="@drawable/splash_image"
+            android:insetBottom="25.8%"
+            android:insetLeft="23.5%"
+            android:insetRight="23.5%"
+            android:insetTop="25.8%" />
+    </item>
+</layer-list>
